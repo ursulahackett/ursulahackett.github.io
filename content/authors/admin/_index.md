@@ -174,7 +174,7 @@ awards:
 
 Dr Ursula Hackett is the Churchill Associate Professor in U.S. Politics at the Rothermere American Institute, University of Oxford, in association with The Queen's College.
 
-Her award-winning book, *America's Voucher Politics: How Elites Learned to Hide the State* is out with Cambridge University Press. She has published her research in journals such as *Perspectives on Politics*, *Policy Studies Journal*, *Studies in American Political Development*, *Electoral Studies*, *Presidential Studies Quarterly*, and *Politics and Religion*.
+Her award-winning book, *America's Voucher Politics: How Elites Learned to Hide the State* is published with Cambridge University Press. She has published her research in journals such as *Perspectives on Politics*, *Policy Studies Journal*, *Studies in American Political Development*, *Electoral Studies*, *Presidential Studies Quarterly*, and *Politics and Religion*.
 
 [More about me →](/about/)
 
