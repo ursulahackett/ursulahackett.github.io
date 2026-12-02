@@ -413,7 +413,7 @@ alt="Legal Plunder cover"
       The Political Development of American Debt Relief
     </h3>
     <p class="mt-1 text-sm">
-      Interview with Thurston &amp; Zackin (25 Jun 2024)
+      Interview with Chloe Thurston and Emily Zackin (25 Jun 2024)
     </p>
     <a
       href="https://newbooksnetwork.com/the-political-development-of-american-debt-relief-2"
@@ -442,7 +442,7 @@ alt="Legal Plunder cover"
       America's New Racial Battle Lines
     </h3>
     <p class="mt-1 text-sm">
-      Interview with Smith &amp; King (21 Apr 2024)
+      Interview with Rogers Smith and Desmond King (21 Apr 2024)
     </p>
     <a
       href="https://newbooksnetwork.com/americas-new-racial-battle-lines"
@@ -472,7 +472,7 @@ alt="Legal Plunder cover"
       When Bad Things Happen to Privileged People
     </h3>
     <p class="mt-1 text-sm">
-      An interview with author Dara Z. Strolovitch (October 31, 2023)
+      An interview with Dara Z. Strolovitch (October 31, 2023)
     </p>
     <a
       href="https://newbooksnetwork.com/when-bad-things-happen-to-privileged-people"
@@ -502,7 +502,7 @@ alt="Legal Plunder cover"
       The Advantage of Disadvantage
     </h3>
     <p class="mt-1 text-sm">
-      An interview with author LaGina Gause (May 6, 2022)
+      An interview with LaGina Gause (May 6, 2022)
     </p>
     <a
       href="https://newbooksnetwork.com/the-advantage-of-disadvantage"
@@ -533,7 +533,7 @@ alt="Legal Plunder cover"
       Movements and Parties
     </h3>
     <p class="mt-1 text-sm">
-      An interview with author Sidney G. Tarrow (April 25, 2022)
+      An interview with Sidney G. Tarrow (April 25, 2022)
     </p>
     <a
       href="https://newbooksnetwork.com/movements-and-parties"
@@ -562,7 +562,7 @@ alt="Legal Plunder cover"
       Why Bad Policies Spread (And Good Ones Don't)
     </h3>
     <p class="mt-1 text-sm">
-      An interview with author Craig Volden (February 21, 2022)
+      An interview with Craig Volden (February 21, 2022)
     </p>
     <a
       href="https://newbooksnetwork.com/why-bad-policies-spread-and-good-ones-dont"
@@ -591,7 +591,7 @@ alt="Legal Plunder cover"
       The Judicial Tug of War
     </h3>
     <p class="mt-1 text-sm">
-      An interview with authors Maya Sen and Adam Bonica (November 17, 2021)
+      An interview with Maya Sen and Adam Bonica (November 17, 2021)
     </p>
     <a
       href="https://newbooksnetwork.com/the-judicial-tug-of-war"
@@ -620,7 +620,7 @@ alt="Legal Plunder cover"
       The Limits of Party
     </h3>
     <p class="mt-1 text-sm">
-      An interview with authors Frances E. Lee and James M. Curry (October 6, 2021)
+      An interview with Frances E. Lee and James M. Curry (October 6, 2021)
     </p>
     <a
       href="https://newbooksnetwork.com/the-limits-of-party"
@@ -649,7 +649,7 @@ alt="Legal Plunder cover"
       Race to the Bottom
     </h3>
     <p class="mt-1 text-sm">
-      An interview with author LaFleur Stephens-Dougan (August 23, 2021)
+      An interview with LaFleur Stephens-Dougan (August 23, 2021)
     </p>
     <a
       href="https://newbooksnetwork.com/race-to-the-bottom"
@@ -678,7 +678,7 @@ alt="Legal Plunder cover"
       Secular Surge
     </h3>
     <p class="mt-1 text-sm">
-      An interview with authors David E. Campbell and Geoffrey C. Layman (August 18, 2021)
+      An interview with David E. Campbell and Geoffrey C. Layman (August 18, 2021)
     </p>
     <a
       href="https://newbooksnetwork.com/secular-surge"
