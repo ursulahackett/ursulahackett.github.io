@@ -153,7 +153,7 @@ Listen to my latest podcast with the New Books Network
 
 <p class="mt-3 text-sm leading-relaxed">
 Alongside the rise of mass incarceration, a second profound development has transpired. Since the 1980s, US policing and punishment have been remade into tools for stripping resources from the nation's most oppressed communities and turning them into public and private revenues.
-<a href="https://press.uchicago.edu/ucp/books/book/chicago/F/bo273819903.html"
+<a href="https://press.uchicago.edu/ucp/books/book/chicago/L/bo249657890.html"
 target="_blank" rel="noopener"
 class="font-semibold hover:underline">
 Legal Plunder: The Predatory Dimensions of Criminal Justice
