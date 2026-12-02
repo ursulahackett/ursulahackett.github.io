@@ -145,27 +145,27 @@ title: "Podcasting"
 <!-- Text column -->
 <div class="featured-podcast__content">
 <p class="text-sm font-semibold tracking-wide uppercase">
-October 28, 2026
+November 28, 2026
 </p>
 <p class="mt-1 text-xs font-semibold tracking-wide uppercase">
 Listen to my latest podcast with the New Books Network
 </p>
 
 <p class="mt-3 text-sm leading-relaxed">
-Supposedly, local politicians are the elected representatives closest to the people they serve, but are they actually accountable to their constituents?  In
+Alongside the rise of mass incarceration, a second profound development has transpired. Since the 1980s, US policing and punishment have been remade into tools for stripping resources from the nation's most oppressed communities and turning them into public and private revenues.
 <a href="https://press.uchicago.edu/ucp/books/book/chicago/F/bo273819903.html"
 target="_blank" rel="noopener"
 class="font-semibold hover:underline">
-The Fog of Accountability: How Institutions Keep Voters from Holding Their Local Governments Accountable
-</a> (University of Chicago Press, 2026), 
-Justin de Benedictis-Kessner shows that they are not: local elections routinely fail to punish bad politicians or reward strong performers. The Fog of Accountability argues that this is because urban politics is defined by minimally effective competition, complex institutions that confuse voters, and a lack of effective media coverage. These institutional features combine to stymie even well-intentioned voters and make accountability difficult. Fixing these problems is challenging, but, as de Benedictis-Kessner shows, change is possible if we can enable citizens to reclaim and assert their political power.
+Legal Plunder: The Predatory Dimensions of Criminal Justice
+</a> (University of Chicago Press, 2025), 
+explores this development's origins, operations, consequences, and the political struggles that surround it. Leveraging historical and contemporary evidence and original ethnographic research, Joshua Page and Joe Soss analyze what they call the predatory dimensions of criminal legal governance.
 </p>
 
 <p class="mt-3 text-sm leading-relaxed">
 
 </p>
 
-<a href="https://newbooksnetwork.com/the-fog-of-accountability"
+<a href="https://newbooksnetwork.com/legal-plunder"
 target="_blank" rel="noopener"
 class="inline-block mt-4 btn btn-primary">
 Listen now
@@ -175,8 +175,8 @@ Listen now
 <!-- Cover column -->
 <div class="featured-podcast__cover">
 <img
-src="fog_accountability.jpg"
-alt="Fog of Accountability cover"
+src="plunder.jpg"
+alt="Legal Plunder cover"
 >
 </div>
 
@@ -195,6 +195,32 @@ alt="Fog of Accountability cover"
 <div class="podcast-wrapper not-prose">
 
 <div class="podcast-grid not-prose">
+
+ <!-- Start podcast chunk -->
+  <div class="podcast-card not-prose">
+    <a href="https://newbooksnetwork.com/the-fog-of-accountability" target="_blank" rel="noopener">
+      <div class="cover-wrapper">
+      <img
+        src="fog_accountability.jpg"
+        alt="Fog of Accountability cover"
+        class="shadow-lg"
+      >
+      </div>
+    </a>
+    <h3 class="mt-4 text-base font-semibold leading-snug">Fog of Accountability</h3>
+    <p class="mt-1 text-sm">
+      Interview with Justin de Benedictis-Kessner (28 Oct 2026)
+    </p>
+    <a
+      href="https://newbooksnetwork.com/the-fog-of-accountability"
+      target="_blank"
+      rel="noopener"
+      class="btn btn-primary mt-3"
+    >
+      Listen here
+    </a>
+  </div>
+
 
  <!-- Start podcast chunk -->
   <div class="podcast-card not-prose">
